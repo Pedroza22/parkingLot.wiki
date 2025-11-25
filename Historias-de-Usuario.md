@@ -22,7 +22,7 @@ Identificador | HU001
 -- | --
 Nombre | Registro de usuario
 Descripción | Como usuario nuevo, quiero registrarme en la plataforma   ingresando mis datos personales para poder crear una cuenta y acceder al   sistema.
-Estructura alámbrica | (Agregar imagen del wireframe aquí)
+Estructura alámbrica | <img width="422" height="547" alt="image" src="https://github.com/user-attachments/assets/1d0beb22-cdbc-4032-adda-fe3ede79f7e0" />
 
 
 
@@ -86,7 +86,7 @@ Identificador | HU002
 -- | --
 Nombre | Inicio de sesión
 Descripción | Como usuario registrado, quiero iniciar sesión   con mi correo y contraseña para acceder a mis funcionalidades.
-Estructura   alámbrica | (Agregar imagen del wireframe)
+Estructura   alámbrica | <img width="456" height="412" alt="image" src="https://github.com/user-attachments/assets/c268b242-3d7c-4314-b823-9d77a300edb1" />
 
 
 
@@ -156,7 +156,7 @@ Identificador | HU003
 -- | --
 Nombre | Recuperación   de contraseña
 Descripción | Como   usuario, quiero recuperar mi contraseña mediante un enlace enviado a mi   correo electrónico.
-Estructura alámbrica | (Agregar   wireframe)
+Estructura alámbrica | <img width="506" height="354" alt="image" src="https://github.com/user-attachments/assets/f7d4757d-d737-4b13-899e-6364ac103159" />
 
 
 
@@ -228,7 +228,7 @@ Identificador | HU004
 -- | --
 Nombre | Cerrar   sesión
 Descripción | Como   usuario, quiero cerrar sesión de manera segura para evitar accesos no   autorizados.
-Estructura alámbrica | (Agregar   wireframe)
+Estructura alámbrica | <img width="458" height="384" alt="image" src="https://github.com/user-attachments/assets/cce667dd-f29b-478a-b63b-831bb3828e31" />
 
 
 
@@ -303,7 +303,7 @@ Identificador | HU005
 -- | --
 Nombre | Ver   parqueaderos
 Descripción | Como   usuario, quiero ver todos los parqueaderos disponibles para seleccionar dónde   quiero reservar.
-Estructura alámbrica | (Agregar   wireframe)
+Estructura alámbrica | <img width="615" height="562" alt="image" src="https://github.com/user-attachments/assets/0bf53d39-d323-4c70-8f9b-d75e2c60076f" />
 
 
 </body>
@@ -383,7 +383,7 @@ Identificador | HU006
 -- | --
 Nombre | Ver   cupos
 Descripción | Como   usuario, quiero ver cuántos cupos quedan disponibles en el parqueadero   seleccionado.
-Estructura alámbrica | (Agregar   wireframe)
+Estructura alámbrica | <img width="683" height="580" alt="image" src="https://github.com/user-attachments/assets/ce844051-1336-4eee-bfd7-472844329542" />
 
 </body>
 
@@ -465,7 +465,7 @@ Identificador | HU007
 -- | --
 Nombre | Reservar   cupo
 Descripción | Como   usuario, quiero reservar un cupo de parqueadero para asegurar disponibilidad   a la hora que lo necesite.
-Estructura alámbrica | (Agregar   wireframe)
+Estructura alámbrica | <img width="431" height="549" alt="image" src="https://github.com/user-attachments/assets/8333e813-3b53-4262-951e-cd7a726bc05a" />
 
 
 
@@ -555,8 +555,7 @@ Identificador | HU008
 -- | --
 Nombre | Cancelar   reserva
 Descripción | Como   usuario, quiero cancelar una reserva antes de usarla debido a cambios de   planes.
-Estructura alámbrica | (Agregar   wireframe)
-
+Estructura alámbrica | <img width="457" height="412" alt="image" src="https://github.com/user-attachments/assets/844136fa-9232-4491-ab55-b5545bd5bf45" />
 
 
 </body>
@@ -649,7 +648,7 @@ Identificador | HU009
 -- | --
 Nombre | Notificación   por correo
 Descripción | Como   usuario, quiero recibir un correo de confirmación cada vez que haga una   reserva.
-Estructura alámbrica | (Agregar   wireframe)
+Estructura alámbrica | <img width="412" height="522" alt="image" src="https://github.com/user-attachments/assets/9f4966b2-6038-4498-bcf4-e86301a2f4a0" />
 
 
 
@@ -744,7 +743,7 @@ Identificador | HU010
 -- | --
 Nombre | Registro   de ingreso
 Descripción | Como   empleado del parqueadero, quiero registrar el ingreso del vehículo para   iniciar el tiempo de uso.
-Estructura alámbrica | (Agregar   wireframe)
+Estructura alámbrica | <img width="423" height="542" alt="image" src="https://github.com/user-attachments/assets/a96c74d4-69bf-44cb-873b-f836dc26f0fd" />
 
 
 </body>
@@ -847,7 +846,7 @@ Identificador | HU011
 -- | --
 Nombre | Registro   de salida
 Descripción | Como   empleado del parqueadero, quiero registrar la salida del vehículo para   calcular el valor a pagar.
-Estructura alámbrica | (Agregar   wireframe)
+Estructura alámbrica | <img width="416" height="548" alt="image" src="https://github.com/user-attachments/assets/37913458-136e-46c1-aa6d-bedd98b2bcc9" />
 
 </body>
 
@@ -949,7 +948,7 @@ Identificador | HU012
 -- | --
 Nombre | Calcular   cobro total
 Descripción | Como   usuario, quiero que el sistema calcule automáticamente el valor de mi uso   según el tiempo en el parqueadero.
-Estructura alámbrica | (Agregar   wireframe)
+Estructura alámbrica | <img width="404" height="555" alt="image" src="https://github.com/user-attachments/assets/2e4aa43a-cc67-4955-a035-7d3b3137a2b0" />
 
 
 </body>
@@ -1055,7 +1054,7 @@ Identificador | HU013
 -- | --
 Nombre | Pago   del servicio
 Descripción | Como   usuario, quiero realizar el pago del servicio al finalizar mi uso del   parqueadero.
-Estructura alámbrica | (Agregar   wireframe)
+Estructura alámbrica | <img width="379" height="457" alt="image" src="https://github.com/user-attachments/assets/dc5f3a99-dba6-4b66-a4f9-27c2516d2b5d" />
 
 
 </body>
@@ -1166,7 +1165,7 @@ Identificador | HU014
 -- | --
 Nombre | Factura   PDF
 Descripción | Como   usuario, quiero recibir una factura en PDF después del pago.
-Estructura alámbrica | (Agregar   wireframe)
+Estructura alámbrica | <img width="423" height="547" alt="image" src="https://github.com/user-attachments/assets/02de8329-826e-4e13-8cbb-5b542007f241" />
 
 </body>
 
@@ -1279,7 +1278,7 @@ Identificador | HU015
 -- | --
 Nombre | Gestión   de parqueaderos
 Descripción | Como   administrador, quiero gestionar los parqueaderos (crear, editar, eliminar)   para mantener actualizada la información.
-Estructura alámbrica | (Agregar   wireframe)
+Estructura alámbrica | <img width="408" height="366" alt="image" src="https://github.com/user-attachments/assets/5c7dfcbb-cf67-48bd-9e65-66925c5e5172" />
 
 
 </body>
